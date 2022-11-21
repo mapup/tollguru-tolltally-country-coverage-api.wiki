@@ -2,20 +2,19 @@
 <details>
   <summary><b>North America</b></summary>
 
-* Mexico
-* Puerto Rico
-* United States of America
+* Bahamas
 * Belize
 * Costa Rica
 * Cuba
+* Dominican Republic
 * El Salvador
 * Guatemala
 * Honduras
+* Jamaica
 * Nicaragua
 * Panama
-* Bahamas
-* Dominican Republic
-* Jamaica
+* Puerto Rico
+* United States of America
 </details>
 
 <details>
