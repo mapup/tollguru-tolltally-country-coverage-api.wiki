@@ -4,6 +4,7 @@
 
 * Bahamas
 * Belize
+* Canada
 * Costa Rica
 * Cuba
 * Dominican Republic
@@ -11,6 +12,7 @@
 * Guatemala
 * Honduras
 * Jamaica
+* Mexico
 * Nicaragua
 * Panama
 * Puerto Rico
