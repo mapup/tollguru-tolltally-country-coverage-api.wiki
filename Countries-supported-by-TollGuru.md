@@ -8,12 +8,10 @@
 * Costa Rica
 * Cuba
 * Dominican Republic
-* El Salvador
 * Guatemala
 * Honduras
 * Jamaica
 * Mexico
-* Nicaragua
 * Panama
 * Puerto Rico
 * United States of America
@@ -40,7 +38,6 @@
 * Czechia
 * Denmark
 * Estonia
-* Finland
 * France
 * Germany
 * Greece
@@ -48,14 +45,10 @@
 * Iceland
 * Ireland
 * Italy
-* Kosovo
 * Latvia
-* Liechtenstein
 * Lithuania
 * Luxembourg
-* Malta
 * Moldova
-* Monaco
 * Montenegro
 * Netherlands
 * North Macedonia
@@ -64,8 +57,6 @@
 * Portugal
 * Romania
 * Russia
-* Russia
-* San Marino
 * Serbia
 * Slovakia
 * Slovenia
@@ -73,25 +64,21 @@
 * Sweden
 * Switzerland
 * Turkey
-* Ukraine
 * United Kingdom
 </details>
 
 <details>
   <summary><b>Asia</b></summary>
 
+* Brunei
 * India
+* Indonesia
 * Malaysia
 * Philippines
 * Singapore
-* Turkmenistan
-* Uzbekistan
-* Brunei
-* Indonesia
-* Kazakhstan
-* Lebanon
-* Thailand
 * Taiwan
+* Thailand
+* Vietnam
 </details>
 
 <details>
@@ -103,12 +90,9 @@
 * Chile
 * Colombia
 * Ecuador
-* Falkland Islands
-* French Guiana
 * Guyana
 * Paraguay
 * Peru
-* Suriname
 * Uruguay
 * Venezuela
 </details>
