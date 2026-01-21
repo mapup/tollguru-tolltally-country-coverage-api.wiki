@@ -46,9 +46,11 @@
 * Ireland
 * Italy
 * Latvia
+* Liechtenstein
 * Lithuania
 * Luxembourg
 * Moldova
+* Monaco
 * Montenegro
 * Netherlands
 * North Macedonia
@@ -70,14 +72,26 @@
 <details>
   <summary><b>Asia</b></summary>
 
+* Azerbaijan
+* Bahrain
+* Bangladesh
 * Brunei
+* China
+* Hong Kong
 * India
 * Indonesia
+* Israel
+* Kazakhstan
+* Laos
 * Malaysia
+* Myanmar
 * Philippines
+* Saudi Arabia
 * Singapore
+* Sri Lanka
 * Taiwan
 * Thailand
+* United Arab Emirates
 * Vietnam
 </details>
 
@@ -95,4 +109,18 @@
 * Peru
 * Uruguay
 * Venezuela
+</details>
+
+<details>
+  <summary><b>Africa</b></summary>
+
+* Côte d'Ivoire
+* Egypt
+* Kenya
+* Morocco
+* Nigeria
+* South Africa
+* Tanzania
+* Tunisia
+* Uganda
 </details>
