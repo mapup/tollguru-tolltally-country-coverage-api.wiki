@@ -8,13 +8,16 @@
 * Costa Rica
 * Cuba
 * Dominican Republic
+* El Salvador
 * Guatemala
+* Haiti
 * Honduras
 * Jamaica
 * Mexico
+* Nicaragua
 * Panama
 * Puerto Rico
-* United States of America
+* United States
 </details>
 
 <details>
@@ -104,9 +107,11 @@
 * Chile
 * Colombia
 * Ecuador
+* French Guiana
 * Guyana
 * Paraguay
 * Peru
+* Suriname
 * Uruguay
 * Venezuela
 </details>
@@ -116,11 +121,11 @@
 
 * Côte d'Ivoire
 * Egypt
+* Ghana
 * Kenya
 * Morocco
 * Nigeria
 * South Africa
 * Tanzania
 * Tunisia
-* Uganda
 </details>
