@@ -128,4 +128,5 @@
 * South Africa
 * Tanzania
 * Tunisia
+* Uganda
 </details>
