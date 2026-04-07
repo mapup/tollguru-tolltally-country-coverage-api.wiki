@@ -1,4 +1,4 @@
-# Welcome to the [TollGuru toll-google-maps](https://github.com/mapup/tollguru-country-coverage-toll-api) wiki!
+# Welcome to the [tollguru-country-coverage-toll-api](https://github.com/mapup/tollguru-country-coverage-toll-api)](https://github.com/mapup/tollguru-country-coverage-toll-api) wiki!
 </br>
 
 ## Table of content
